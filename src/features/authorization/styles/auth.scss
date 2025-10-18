@@ -1,0 +1,87 @@
+.auth {
+  width: 100%;
+  min-height: 100dvh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  &__win {
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    width: calc(100% - 48px);
+    max-width: 440px;
+    border-radius: 6px;
+    padding: 32px;
+    gap: 24px;
+  }
+
+  &__title {
+    text-align: center;
+    letter-spacing: 0.05em;
+  }
+
+  &__subtitle {
+    text-align: center;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0.02em;
+  }
+
+  &__header {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  &__logo-block {
+    padding: 20px 0px;
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+
+  &__logo-text {
+    letter-spacing: 0.05em;
+  }
+
+  &__back {
+    position: absolute;
+    top: 0;
+    left: 0;
+    font-size: 16px;
+    padding: 8px 16px;
+    cursor: pointer;
+  }
+
+  &__form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  &__error {
+    margin-top: -10px;
+  }
+
+  &__otp {
+    & .ant-otp {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    & .ant-otp-input-wrapper {
+      flex: 1;
+    }
+    & .ant-otp-input {
+      height: 60px;
+      font-size: 24px;
+      font-weight: bold;
+    }
+  }
+
+  &__input .ant-input-prefix {
+    opacity: 0.45;
+  }
+}
